@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Mintdell">
+  <title>Mintdell</title>
+  <rect width="256" height="256" rx="56" fill="#000000"/>
+  <path fill="#ffffff" transform="translate(28 28) scale(0.78125)" d="M0 0 L256 0 L256 256 L212 256 L212 120 A31 31 0 0 0 150 120 L150 256 L106 256 L106 120 A31 31 0 0 0 44 120 L44 256 L0 256 Z"/>
+</svg>
