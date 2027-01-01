@@ -6,12 +6,16 @@
 
 <p align="center">
   Websites and interfaces, artificial intelligence, photography.<br>
-  One person, from content to release.
+  A small studio, from content to release.
+</p>
+
+<p align="center">
+  <a href="https://mintdell.com">mintdell.com</a>
 </p>
 
 ---
 
-Mintdell is one person's studio. Design, code, automation and photography happen in the same pair of hands, so the brief does not change hands and decisions can be made the same day.
+Mintdell is a small studio. Design, code, automation and photography are handled in one place, so the brief stays with the people doing the work and decisions can be made the same day.
 
 ## What each discipline is for
 
@@ -41,4 +45,6 @@ The three often run together: a new site needs photos, and a busy site usually h
 
 ## Contact
 
-[workwithdap@gmail.com](mailto:workwithdap@gmail.com) — usually within two working days.
+Website: [mintdell.com](https://mintdell.com)
+
+Email: [workwithdap@gmail.com](mailto:workwithdap@gmail.com) — usually within two working days.
